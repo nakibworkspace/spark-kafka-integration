@@ -1,0 +1,6 @@
+__pycache__
+*.pyc
+.git
+.env
+prompt.md
+quickguide.md
